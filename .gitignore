@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# Environment variables (never commit secrets)
+.env
+.env.local
+.env.*.local
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Build output
+dist/
+.env.*
+!.env.example
+
+# Allow safe example configuration files
+!.env.example
+!**/.env.example
